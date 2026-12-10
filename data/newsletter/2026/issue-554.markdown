@@ -27,7 +27,7 @@ This is a weekly summary of what's going on in its community.
 
 ## In brief
 
-- [Dreamstop - a language for disambiguating text (built with Haskell)](https://dreamstop.openfp.net/)
+- [Dreamstop - a language for disambiguating text (built with Haskell)](https://dreamstop.openfp.net/) by Daniel Firth
   > dreamstop is a language for disambiguating text. It checks that a piece of writing very likely means only one thing. A sentence is clear when there is only one way to read it. It is ambiguous when there is more than one way to read it, and it is nonsense when there is no way to read it.
 
 - [From Hugs to Cupid: a little love for an old Haskell interpreter](https://discourse.haskell.org/t/ann-from-hugs-to-cupid-a-little-love-for-an-old-haskell-interpreter/15278) by Andrea Bedini
