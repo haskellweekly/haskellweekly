@@ -561,5 +561,6 @@ all =
     Issue.Issue <$> Date.fromGregorian 2026 12 3 <*> Number.fromNatural 553,
     Issue.Issue <$> Date.fromGregorian 2026 12 10 <*> Number.fromNatural 554,
     Issue.Issue <$> Date.fromGregorian 2026 12 17 <*> Number.fromNatural 555,
-    Issue.Issue <$> Date.fromGregorian 2026 12 24 <*> Number.fromNatural 556
+    Issue.Issue <$> Date.fromGregorian 2026 12 24 <*> Number.fromNatural 556,
+    Issue.Issue <$> Date.fromGregorian 2026 12 31 <*> Number.fromNatural 557
   ]
